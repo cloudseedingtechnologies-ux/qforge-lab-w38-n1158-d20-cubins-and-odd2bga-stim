@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.so
+*.part
+.DS_Store
+c37_odd2bga_d14_cert

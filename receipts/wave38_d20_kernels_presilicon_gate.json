@@ -1,0 +1,118 @@
+{
+  "QPU": false,
+  "cpu_early_breaks_branchA": 75904,
+  "cpu_early_breaks_branchB": 80730,
+  "cpu_hits_branchA": 331,
+  "cpu_hits_branchB": 10676,
+  "cpu_q20_hits_branchA": 162,
+  "cpu_standalone_w1_to_5_branchB": 97,
+  "cpu_wt_hist_branchA": {
+    "4": 10,
+    "5": 86,
+    "6": 171,
+    "7": 58,
+    "8": 6
+  },
+  "cpu_wt_hist_branchB": {
+    "6": 319,
+    "7": 1012,
+    "8": 2852,
+    "9": 6493
+  },
+  "gpu_parity": null,
+  "n_act": 28,
+  "q_charts": 15,
+  "schema": "c38_d20_kernels_parity_v1",
+  "static_audit": {
+    "branchA": {
+      "LOCAL": 0,
+      "REG": 44,
+      "SHARED": 5696,
+      "STACK": 0,
+      "banned_opcodes": 0,
+      "bytes": 24864,
+      "cubin": "c38_z127_d20_branchA_sm86.cubin",
+      "elf_frame_size": 0,
+      "elf_min_stack_size": 0,
+      "kparam_count": 12,
+      "kparam_offsets": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "kparam_sizes": [
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        4
+      ],
+      "sha256": "bf60b34790f9f7b45d89bc88999408bfd66d26ae923eddb15610a5677d666db4",
+      "symbol": "z127_d20_branchA_l5r3_sm86_kernel"
+    },
+    "branchB": {
+      "LOCAL": 0,
+      "REG": 36,
+      "SHARED": 6400,
+      "STACK": 0,
+      "banned_opcodes": 0,
+      "bytes": 16800,
+      "cubin": "c38_z127_d20_branchB_sm86.cubin",
+      "elf_frame_size": 0,
+      "elf_min_stack_size": 0,
+      "kparam_count": 11,
+      "kparam_offsets": [
+        0,
+        4,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "kparam_sizes": [
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        4
+      ],
+      "sha256": "a14ce7a3abd428471ecfe2ba2be4bcdf949ba8d6b6f28b9885c40a8127c15684",
+      "symbol": "z127_d20_branchB_r5_sm86_kernel"
+    }
+  },
+  "static_gate_negative_mutants": {
+    "reject_ldl": true,
+    "reject_reg65": true,
+    "reject_stack16": true,
+    "reject_stl": true,
+    "reject_udiv": true
+  },
+  "status": "PRE_SILICON_GATE_PASS"
+}

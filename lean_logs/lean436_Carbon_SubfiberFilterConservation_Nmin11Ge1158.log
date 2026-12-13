@@ -1,0 +1,28 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_SubfiberFilterConservation_Nmin11Ge1158.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-10T19:02:23-08:00
+print_axioms_in_file=yes
+'subfiber_filter_r_layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_conservation_n11_ge_1158' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_conservation_n12_ge_2291' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_conservation_n13_ge_4537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_conservation_n15_ge_17906' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_conservation_n20_ge_560495' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_conservation_n24_ge_8870512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M57_subfiber_cap_threshold_r_plus_4_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=6
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=checkCounts40_5 L1_finset_val_sum L1_multiset_sub_sum L1_translate_zero L2_powerset_inj L3_unique_nonzero_order2 L4_hit_step_universal L4_no_2b_eq_subset_sum L5_subfiber_filter_cap L6_exists_involution_free_shift_ge3 L6_sitjar_s_cap L7_powerset_sdiff_sub_one_sum mutant_M57_subfiber_cap_threshold_r_plus_4_sharp subfiber_conservation_n11_ge_1158 subfiber_conservation_n12_ge_2291 subfiber_conservation_n13_ge_4537 subfiber_conservation_n15_ge_17906 subfiber_conservation_n20_ge_560495 subfiber_conservation_n24_ge_8870512 subfiber_filter_r_layer_bound translateZeroEmb ValidFonSet 
+export_decls_requested=22
+olean_rc=0 export_rc=0 export_bytes=36316796
+nanoda_checked_decls=7620
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-10T19:02:39-08:00

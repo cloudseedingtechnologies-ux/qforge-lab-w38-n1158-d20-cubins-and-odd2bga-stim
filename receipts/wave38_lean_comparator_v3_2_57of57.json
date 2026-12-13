@@ -1,0 +1,792 @@
+{
+  "schema": "QForge_Comparator_v3.2_Anneal_PostBoundaryAudit_Receipt_v3",
+  "QPU": false,
+  "clay_proof": 0,
+  "selftest_checks": 34,
+  "selftest": {
+    "clean_tier1_with_escaped_str_and_char": "PASS",
+    "block_skipKernelTC": "BLOCKED",
+    "block_linter_false": "BLOCKED",
+    "block_disallowed_set_option": "BLOCKED",
+    "block_guillemet_set_option": "BLOCKED",
+    "block_native_decide": "BLOCKED",
+    "block_ofReduceBool": "BLOCKED",
+    "block_unqualified_ofReduceNat": "BLOCKED",
+    "block_local_notation": "BLOCKED",
+    "block_syntax_decl": "BLOCKED",
+    "block_sorry_token": "BLOCKED",
+    "block_sorryAx_token": "BLOCKED",
+    "block_csimp_attr": "BLOCKED",
+    "block_init_attr": "BLOCKED",
+    "block_posthoc_attribute_extern": "BLOCKED",
+    "block_unsafe_opaque": "BLOCKED",
+    "block_hash_eval": "BLOCKED",
+    "block_run_cmd": "BLOCKED",
+    "block_by_elab": "BLOCKED",
+    "block_include_str": "BLOCKED",
+    "block_import_lean": "BLOCKED",
+    "block_meta_import_lean": "BLOCKED",
+    "block_open_io": "BLOCKED",
+    "block_multi_open_lean": "BLOCKED",
+    "block_unsafe_rec": "BLOCKED",
+    "block_tier1_custom_axiom": "BLOCKED",
+    "block_guillemet_axiom": "BLOCKED",
+    "block_missing_mutant": "BLOCKED",
+    "block_vacuous_true_mutant": "BLOCKED",
+    "block_escaped_backslash_str_bypass": "BLOCKED",
+    "block_char_quote_bypass": "BLOCKED",
+    "block_duplicate_name_shadowing": "BLOCKED",
+    "block_default_arg_stmt_drift": "BLOCKED",
+    "block_ambient_variable_injection": "BLOCKED"
+  },
+  "count": 57,
+  "verified_nanoda_logs": 57,
+  "total_taint_bits": 0,
+  "files": [
+    {
+      "file": "Carbon_AbelianBBDimension.lean",
+      "sha256": "126fe75dcd135ef9",
+      "mutants": [
+        "mutant_M2_missing_two_is_false"
+      ],
+      "statement_pin_count": 9,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 19075,
+      "dual_kernel_log": "lean_logs/lean436_Carbon_AbelianBBDimension.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_AbelianBBDimension.formalization.yaml"
+    },
+    {
+      "file": "Carbon_AnnealBitPackAndSubcosetCaps.lean",
+      "sha256": "17f755de40c9f616",
+      "mutants": [
+        "mutant_M41_naive_shift9_overflows_u64_at_bit55",
+        "mutant_M41_q257_corrupts_adjacent_8bit_lane"
+      ],
+      "statement_pin_count": 15,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 6993,
+      "dual_kernel_log": "lean_logs/wave32/lean436_Carbon_AnnealBitPackAndSubcosetCaps.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_AnnealBitPackAndSubcosetCaps.formalization.yaml"
+    },
+    {
+      "file": "Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.lean",
+      "sha256": "64da9a81209bcf0e",
+      "mutants": [
+        "mutant_M36_insufficient_shift_budget_fails"
+      ],
+      "statement_pin_count": 16,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5220,
+      "dual_kernel_log": "lean_logs/proofs36_37_v28/lean436_Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.formalization.yaml"
+    },
+    {
+      "file": "Carbon_BBParityAndPigeonhole.lean",
+      "sha256": "41466d4c8ff847c2",
+      "mutants": [
+        "mutant_M11_card_eq_m_fails"
+      ],
+      "statement_pin_count": 5,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 9127,
+      "dual_kernel_log": "lean_logs/proof11_v9/lean436_Carbon_BBParityAndPigeonhole.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_BBParityAndPigeonhole.formalization.yaml"
+    },
+    {
+      "file": "Carbon_CSSScheduleCommutation.lean",
+      "sha256": "ed79752e65c39685",
+      "mutants": [
+        "mutant_M8_unsplit_schedule_leaks"
+      ],
+      "statement_pin_count": 8,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 4563,
+      "dual_kernel_log": "lean_logs/proof8_v6/lean436_Carbon_CSSScheduleCommutation.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_CSSScheduleCommutation.formalization.yaml"
+    },
+    {
+      "file": "Carbon_ClosedClusterZeroLeak.lean",
+      "sha256": "9516df1985c93bf8",
+      "mutants": [
+        "mutant_M10_non_interior_var_leaks"
+      ],
+      "statement_pin_count": 5,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 4314,
+      "dual_kernel_log": "lean_logs/proof10_v8/lean436_Carbon_ClosedClusterZeroLeak.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_ClosedClusterZeroLeak.formalization.yaml"
+    },
+    {
+      "file": "Carbon_CrossCosetHookAndMultiCosetKill.lean",
+      "sha256": "9e3d235ea7ccd032",
+      "mutants": [
+        "mutant_M23_odd_hook_allows_odd_logical"
+      ],
+      "statement_pin_count": 7,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 6140,
+      "dual_kernel_log": "lean_logs/proof23_v21/lean436_Carbon_CrossCosetHookAndMultiCosetKill.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_CrossCosetHookAndMultiCosetKill.formalization.yaml"
+    },
+    {
+      "file": "Carbon_CyclotomicMod3Cap.lean",
+      "sha256": "9a49080979d48796",
+      "mutants": [
+        "mutant_M28_strict_ineq_fails_at_N6_n3"
+      ],
+      "statement_pin_count": 21,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 12630,
+      "dual_kernel_log": "lean_logs/proofs27_29_v25/lean436_Carbon_CyclotomicMod3Cap.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_CyclotomicMod3Cap.formalization.yaml"
+    },
+    {
+      "file": "Carbon_DeadCosetCapClosure.lean",
+      "sha256": "60c28c02341ab294",
+      "mutants": [
+        "mutant_M19_drop_dead_hypothesis_fails"
+      ],
+      "statement_pin_count": 5,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 4892,
+      "dual_kernel_log": "lean_logs/proof19_v17/lean436_Carbon_DeadCosetCapClosure.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_DeadCosetCapClosure.formalization.yaml"
+    },
+    {
+      "file": "Carbon_DisjointInfoSetBrouwerZimmermann.lean",
+      "sha256": "6f23f723e15589a6",
+      "mutants": [
+        "mutant_M17_drop_disjoint_fails"
+      ],
+      "statement_pin_count": 4,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 3050,
+      "dual_kernel_log": "lean_logs/proof17_v15/lean436_Carbon_DisjointInfoSetBrouwerZimmermann.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_DisjointInfoSetBrouwerZimmermann.formalization.yaml"
+    },
+    {
+      "file": "Carbon_FonollosaM3Omega4Soundness.lean",
+      "sha256": "3eedede98d8ac8f4",
+      "mutants": [
+        "mutant_M15_drop_prime_q_fails"
+      ],
+      "statement_pin_count": 4,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 4335,
+      "dual_kernel_log": "lean_logs/proof15_v13/lean436_Carbon_FonollosaM3Omega4Soundness.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_FonollosaM3Omega4Soundness.formalization.yaml"
+    },
+    {
+      "file": "Carbon_FonollosaV3ReflectionAndLookahead.lean",
+      "sha256": "805c91811e7fc517",
+      "mutants": [
+        "mutant_M16_card_lt_three_fails"
+      ],
+      "statement_pin_count": 7,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 2520,
+      "dual_kernel_log": "lean_logs/proof16_v14/lean436_Carbon_FonollosaV3ReflectionAndLookahead.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_FonollosaV3ReflectionAndLookahead.formalization.yaml"
+    },
+    {
+      "file": "Carbon_FrobeniusCeilingBB.lean",
+      "sha256": "2e90d3827375961a",
+      "mutants": [
+        "mutant_M4_tightened_weight_bound_is_false"
+      ],
+      "statement_pin_count": 9,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5774,
+      "dual_kernel_log": "lean_logs/lean436_Carbon_FrobeniusCeilingBB.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_FrobeniusCeilingBB.formalization.yaml"
+    },
+    {
+      "file": "Carbon_HereditaryExtAndSubsetSumPigeonhole.lean",
+      "sha256": "edf0cb43b166cc0a",
+      "mutants": [
+        "mutant_M26_unpunctured_two_pow_n_fails"
+      ],
+      "statement_pin_count": 10,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 6162,
+      "dual_kernel_log": "lean_logs/proof26_v24/lean436_Carbon_HereditaryExtAndSubsetSumPigeonhole.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_HereditaryExtAndSubsetSumPigeonhole.formalization.yaml"
+    },
+    {
+      "file": "Carbon_LatticeCosetCollapse.lean",
+      "sha256": "4eb356edeac5968f",
+      "mutants": [
+        "mutant_M3_relaxed_le_is_false"
+      ],
+      "statement_pin_count": 6,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 3307,
+      "dual_kernel_log": "lean_logs/proof3_backfill/lean436_Carbon_LatticeCosetCollapse.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_LatticeCosetCollapse.formalization.yaml"
+    },
+    {
+      "file": "Carbon_Mod2pAndMod12_TwoAdicCap.lean",
+      "sha256": "094e14065692d759",
+      "mutants": [
+        "mutant_M38_fiber_pigeonhole_exact_at_N6_n3"
+      ],
+      "statement_pin_count": 27,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 13160,
+      "dual_kernel_log": "lean_logs/proof38_v29/lean436_Carbon_Mod2pAndMod12_TwoAdicCap.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_Mod2pAndMod12_TwoAdicCap.formalization.yaml"
+    },
+    {
+      "file": "Carbon_Mod4EmptyBucketPruneAndMod8Check.lean",
+      "sha256": "73a0b45b3d6ed952",
+      "mutants": [
+        "mutant_M33_equal_budget_allows_valid_extension_mod20"
+      ],
+      "statement_pin_count": 25,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 12861,
+      "dual_kernel_log": "lean_logs/proofs33_35_v27/lean436_Carbon_Mod4EmptyBucketPruneAndMod8Check.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_Mod4EmptyBucketPruneAndMod8Check.formalization.yaml"
+    },
+    {
+      "file": "Carbon_N1032Mod12MultiShiftKill.lean",
+      "sha256": "e238ddafe53b63a0",
+      "mutants": [
+        "mutant_M46_q87_permits_mod12_histogram"
+      ],
+      "statement_pin_count": 52,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7368,
+      "dual_kernel_log": "lean_logs/wave33/lean436_Carbon_N1032Mod12MultiShiftKill.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_N1032Mod12MultiShiftKill.formalization.yaml"
+    },
+    {
+      "file": "Carbon_N1034Mod22AllFiberKill.lean",
+      "sha256": "057ce2899179a81b",
+      "mutants": [
+        "mutant_M48_q48_permits_n1034_witness"
+      ],
+      "statement_pin_count": 76,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7415,
+      "dual_kernel_log": "lean_logs/wave34/lean436_Carbon_N1034Mod22AllFiberKill.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_N1034Mod22AllFiberKill.formalization.yaml"
+    },
+    {
+      "file": "Carbon_N1036Mod28AllFiberKill.lean",
+      "sha256": "1c12696dace3fca8",
+      "mutants": [
+        "mutant_M49_q38_permits_n1036_witness"
+      ],
+      "statement_pin_count": 173,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 8064,
+      "dual_kernel_log": "lean_logs/wave34/lean436_Carbon_N1036Mod28AllFiberKill.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_N1036Mod28AllFiberKill.formalization.yaml"
+    },
+    {
+      "file": "Carbon_N1037Mod17OrbitKill_And_PackRq64.lean",
+      "sha256": "f607c68b3cba1aed",
+      "mutants": [
+        "mutant_M44_q257_or_bleeds_into_next_lane",
+        "mutant_M44b_q62_permits_mod17_subset"
+      ],
+      "statement_pin_count": 62,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 8064,
+      "dual_kernel_log": "lean_logs/wave34/lean436_Carbon_N1037Mod17OrbitKill_And_PackRq64.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_N1037Mod17OrbitKill_And_PackRq64.formalization.yaml"
+    },
+    {
+      "file": "Carbon_N1040Mod13MultiShiftKill.lean",
+      "sha256": "ee81ecc6cd38783d",
+      "mutants": [
+        "mutant_M45_q81_permits_mod13_histogram"
+      ],
+      "statement_pin_count": 84,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7285,
+      "dual_kernel_log": "lean_logs/wave33/lean436_Carbon_N1040Mod13MultiShiftKill.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_N1040Mod13MultiShiftKill.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonAbelian2BGAGirth6Conjugacy.lean",
+      "sha256": "46075c0d1d29eb28",
+      "mutants": [
+        "mutant_M12_drop_conjugacy_disjoint_fails_on_S3"
+      ],
+      "statement_pin_count": 7,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 3147,
+      "dual_kernel_log": "lean_logs/proof12_v10/lean436_Carbon_NonAbelian2BGAGirth6Conjugacy.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_NonAbelian2BGAGirth6Conjugacy.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonAbelian2BGASandwich.lean",
+      "sha256": "b971e858b8e1672e",
+      "mutants": [
+        "mutant_M9_leftReg_noncomm_on_S3"
+      ],
+      "statement_pin_count": 11,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5302,
+      "dual_kernel_log": "lean_logs/proof9_v7/lean436_Carbon_NonAbelian2BGASandwich.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_NonAbelian2BGASandwich.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonAbelianBilateralOrbitAut.lean",
+      "sha256": "c5327a5ab6ca4e38",
+      "mutants": [
+        "mutant_M13_drop_centralizer_breaks_left_equivariance_on_S3"
+      ],
+      "statement_pin_count": 7,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 2688,
+      "dual_kernel_log": "lean_logs/proof13_v11/lean436_Carbon_NonAbelianBilateralOrbitAut.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_NonAbelianBilateralOrbitAut.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonUnitTheorem1D.lean",
+      "sha256": "885143f6c2a1e465",
+      "mutants": [
+        "mutant_M6_missing_gcd_gt_one_is_false"
+      ],
+      "statement_pin_count": 7,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5140,
+      "dual_kernel_log": "lean_logs/proof6_v2/lean436_Carbon_NonUnitTheorem1D.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_NonUnitTheorem1D.formalization.yaml"
+    },
+    {
+      "file": "Carbon_OrderedMITMSplitBijection.lean",
+      "sha256": "e4bfae93adaa48f5",
+      "mutants": [
+        "mutant_M18_drop_order_breaks_uniqueness"
+      ],
+      "statement_pin_count": 4,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 3082,
+      "dual_kernel_log": "lean_logs/proof18_v16/lean436_Carbon_OrderedMITMSplitBijection.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_OrderedMITMSplitBijection.formalization.yaml"
+    },
+    {
+      "file": "Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.lean",
+      "sha256": "f7d65ee259f75514",
+      "mutants": [
+        "mutant_M39_drop_quotient_bound_allows_noncoprime_diff"
+      ],
+      "statement_pin_count": 28,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 13487,
+      "dual_kernel_log": "lean_logs/wave30/lean436_Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.formalization.yaml"
+    },
+    {
+      "file": "Carbon_PairwiseLeafDecouplingSoundness.lean",
+      "sha256": "341e002f17c4a29f",
+      "mutants": [
+        "mutant_M25_wrong_shift_false_prunes"
+      ],
+      "statement_pin_count": 8,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 3188,
+      "dual_kernel_log": "lean_logs/proof25_v23/lean436_Carbon_PairwiseLeafDecouplingSoundness.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_PairwiseLeafDecouplingSoundness.formalization.yaml"
+    },
+    {
+      "file": "Carbon_PowerOfTwoFonollosaImpossibility.lean",
+      "sha256": "276c2c0271dc849f",
+      "mutants": [
+        "mutant_M27_n2_N2_exists"
+      ],
+      "statement_pin_count": 15,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 16815,
+      "dual_kernel_log": "lean_logs/proofs27_29_v25/lean436_Carbon_PowerOfTwoFonollosaImpossibility.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_PowerOfTwoFonollosaImpossibility.formalization.yaml"
+    },
+    {
+      "file": "Carbon_PrimePowerOrderLiftingLTE.lean",
+      "sha256": "fad17e4d0f2ac386",
+      "mutants": [
+        "mutant_M29_even_prime_p2_breaks_lte"
+      ],
+      "statement_pin_count": 13,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5282,
+      "dual_kernel_log": "lean_logs/proofs27_29_v25/lean436_Carbon_PrimePowerOrderLiftingLTE.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_PrimePowerOrderLiftingLTE.formalization.yaml"
+    },
+    {
+      "file": "Carbon_PuncturedNullspaceFilter.lean",
+      "sha256": "3328b9223dbff095",
+      "mutants": [
+        "mutant_M20_drop_annihilator_fails"
+      ],
+      "statement_pin_count": 5,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 4483,
+      "dual_kernel_log": "lean_logs/proof20_v18/lean436_Carbon_PuncturedNullspaceFilter.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_PuncturedNullspaceFilter.formalization.yaml"
+    },
+    {
+      "file": "Carbon_PureBlockAndSheetCeiling.lean",
+      "sha256": "8cccba45557a8259",
+      "mutants": [
+        "mutant_M21_drop_nontrivial_fails"
+      ],
+      "statement_pin_count": 11,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5717,
+      "dual_kernel_log": "lean_logs/proof21_v19/lean436_Carbon_PureBlockAndSheetCeiling.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_PureBlockAndSheetCeiling.formalization.yaml"
+    },
+    {
+      "file": "Carbon_SafePrimeMod6Rebase.lean",
+      "sha256": "af8f438c7465cedd",
+      "mutants": [
+        "mutant_M5_relaxed_gt2_safe_prime_is_false"
+      ],
+      "statement_pin_count": 4,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 2393,
+      "dual_kernel_log": "lean_logs/proof5/lean436_Carbon_SafePrimeMod6Rebase.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_SafePrimeMod6Rebase.formalization.yaml"
+    },
+    {
+      "file": "Carbon_Sandwich216DecoupledSchedule.lean",
+      "sha256": "89d33d90b771321e",
+      "mutants": [
+        "mutant_M14_unflipped_ZR_breaks_order_iff"
+      ],
+      "statement_pin_count": 10,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 4406,
+      "dual_kernel_log": "lean_logs/proof14_v12/lean436_Carbon_Sandwich216DecoupledSchedule.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_Sandwich216DecoupledSchedule.formalization.yaml"
+    },
+    {
+      "file": "Carbon_SimplexTriangleKillAndT2Bitmask.lean",
+      "sha256": "83d2ff6bf317b9fc",
+      "mutants": [
+        "mutant_M22_drop_upper_bound_fails"
+      ],
+      "statement_pin_count": 6,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5852,
+      "dual_kernel_log": "lean_logs/proof22_v20/lean436_Carbon_SimplexTriangleKillAndT2Bitmask.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_SimplexTriangleKillAndT2Bitmask.formalization.yaml"
+    },
+    {
+      "file": "Carbon_SingletonConservation_Nmin11Ge1157_And_2OverN.lean",
+      "sha256": "c46b43d44991a8d7",
+      "mutants": [
+        "mutant_M56_lhs_plus_two_refuted_by_n4_N12",
+        "mutant_M56b_involution_free_shift_fails_at_n2_N2"
+      ],
+      "statement_pin_count": 26,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 10023,
+      "dual_kernel_log": "lean_logs/wave37/lean436_Carbon_SingletonConservation_Nmin11Ge1157_And_2OverN.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_SingletonConservation_Nmin11Ge1157_And_2OverN.formalization.yaml"
+    },
+    {
+      "file": "Carbon_SubfiberFilterConservation_Nmin11Ge1158.lean",
+      "sha256": "47228b43e5ab55c8",
+      "mutants": [
+        "mutant_M57_subfiber_cap_threshold_r_plus_4_sharp"
+      ],
+      "statement_pin_count": 22,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7620,
+      "dual_kernel_log": "lean_logs/wave38/lean436_Carbon_SubfiberFilterConservation_Nmin11Ge1158.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_SubfiberFilterConservation_Nmin11Ge1158.formalization.yaml"
+    },
+    {
+      "file": "Carbon_Unanchored2BGACokernelMITMAndN1032Mod12.lean",
+      "sha256": "a2dc268c3d39450f",
+      "mutants": [
+        "mutant_M40_under_budget_t_misses_valid_kernel_coset"
+      ],
+      "statement_pin_count": 15,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 10234,
+      "dual_kernel_log": "lean_logs/wave31/lean436_Carbon_Unanchored2BGACokernelMITMAndN1032Mod12.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_Unanchored2BGACokernelMITMAndN1032Mod12.formalization.yaml"
+    },
+    {
+      "file": "Carbon_UnitBranchFonollosa.lean",
+      "sha256": "45291c684f79b297",
+      "mutants": [
+        "mutant_M1_widened_upper_endpoint_is_false"
+      ],
+      "statement_pin_count": 9,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5014,
+      "dual_kernel_log": "lean_logs/lean436_Carbon_UnitBranchFonollosa.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_UnitBranchFonollosa.formalization.yaml"
+    },
+    {
+      "file": "Carbon_UnitCosetCapAndActiveCSSSoundness.lean",
+      "sha256": "ec324aabc32c45c7",
+      "mutants": [
+        "mutant_M24_non_divisor_coset_pullback_fails"
+      ],
+      "statement_pin_count": 14,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 8124,
+      "dual_kernel_log": "lean_logs/proof24_v22/lean436_Carbon_UnitCosetCapAndActiveCSSSoundness.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_UnitCosetCapAndActiveCSSSoundness.formalization.yaml"
+    },
+    {
+      "file": "Carbon_UniversalOddPrimeCyclotomicCap.lean",
+      "sha256": "3f36662cf2c9d9b8",
+      "mutants": [
+        "mutant_M31_strict_ineq_fails"
+      ],
+      "statement_pin_count": 28,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 18682,
+      "dual_kernel_log": "lean_logs/proofs31_32_v26/lean436_Carbon_UniversalOddPrimeCyclotomicCap.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_UniversalOddPrimeCyclotomicCap.formalization.yaml"
+    },
+    {
+      "file": "Carbon_VectorizedLeafAndGL1.lean",
+      "sha256": "f82e963e96680fc0",
+      "mutants": [
+        "mutant_M7_nonunit_scaling_is_false"
+      ],
+      "statement_pin_count": 9,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 3322,
+      "dual_kernel_log": "lean_logs/proof7_v5/lean436_Carbon_VectorizedLeafAndGL1.log",
+      "taint_bits": 0,
+      "yaml": "Carbon_VectorizedLeafAndGL1.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_AnnealProfileV1_StarlightBarrettInvolution.lean",
+      "sha256": "7ee4e8d4b2e022f0",
+      "mutants": [
+        "mutant_M35_dropping_coprime_breaks_involution"
+      ],
+      "statement_pin_count": 7,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5680,
+      "dual_kernel_log": "lean_logs/proofs33_35_v27/lean436_Cobalt_AnnealProfileV1_StarlightBarrettInvolution.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_AnnealProfileV1_StarlightBarrettInvolution.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_DoubleDisjointness_Nmin11Ge1038_And_OddOdd2BGAParity.lean",
+      "sha256": "014048addef7bb98",
+      "mutants": [
+        "mutant_M50a_odd_double_bound_cannot_jump_to_n_plus_1",
+        "mutant_M50b_even_col_weight_permits_odd_codeword"
+      ],
+      "statement_pin_count": 16,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7735,
+      "dual_kernel_log": "lean_logs/wave34/lean436_Cobalt_DoubleDisjointness_Nmin11Ge1038_And_OddOdd2BGAParity.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_DoubleDisjointness_Nmin11Ge1038_And_OddOdd2BGAParity.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_FullSitjarBound_Nmin11Ge1127.lean",
+      "sha256": "90c50b9ef2e31a6b",
+      "mutants": [
+        "mutant_M51_n4_valid_at_N12_refutes_sitjar_without_ge5"
+      ],
+      "statement_pin_count": 27,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7684,
+      "dual_kernel_log": "lean_logs/wave35/lean436_Cobalt_FullSitjarBound_Nmin11Ge1127.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_FullSitjarBound_Nmin11Ge1127.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_Mod4AllCosetOccupancy.lean",
+      "sha256": "9435615c9d808a10",
+      "mutants": [
+        "mutant_M32_dropping_deficit_bound_allows_empty_coset"
+      ],
+      "statement_pin_count": 21,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 15032,
+      "dual_kernel_log": "lean_logs/proofs31_32_v26/lean436_Cobalt_Mod4AllCosetOccupancy.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_Mod4AllCosetOccupancy.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_Mod6AllOccupancy_And_C2Le8_Q175.lean",
+      "sha256": "a4cf511104ac7907",
+      "mutants": [
+        "mutant_M47_q176_breaks_all_four_mod6_bounds"
+      ],
+      "statement_pin_count": 41,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 6201,
+      "dual_kernel_log": "lean_logs/wave33/lean436_Cobalt_Mod6AllOccupancy_And_C2Le8_Q175.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_Mod6AllOccupancy_And_C2Le8_Q175.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_Mod8AntipodalGaloisCap.lean",
+      "sha256": "3fe607d200fd1cd9",
+      "mutants": [
+        "mutant_M34_small_deficit_needed_for_six_mod8_buckets"
+      ],
+      "statement_pin_count": 32,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 15259,
+      "dual_kernel_log": "lean_logs/proofs33_35_v27/lean436_Cobalt_Mod8AntipodalGaloisCap.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_Mod8AntipodalGaloisCap.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_Mod8MultiShiftCap4_Q133.lean",
+      "sha256": "8d8e8839063028b0",
+      "mutants": [
+        "mutant_M43_q134_permits_c8_eq_5"
+      ],
+      "statement_pin_count": 33,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 6431,
+      "dual_kernel_log": "lean_logs/wave32/lean436_Cobalt_Mod8MultiShiftCap4_Q133.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_Mod8MultiShiftCap4_Q133.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_N1027AnalyticKill_And_Mod13Midpoint.lean",
+      "sha256": "f145901d16fa1739",
+      "mutants": [
+        "mutant_M42_q82_permits_82_zero_sums"
+      ],
+      "statement_pin_count": 18,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 10452,
+      "dual_kernel_log": "lean_logs/wave32/lean436_Cobalt_N1027AnalyticKill_And_Mod13Midpoint.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_N1027AnalyticKill_And_Mod13Midpoint.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_OddPrimePlusOneImpossibility.lean",
+      "sha256": "9bed913eff656069",
+      "mutants": [
+        "mutant_M30_dropping_p_lt_n_allows_N3_n2"
+      ],
+      "statement_pin_count": 15,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 19909,
+      "dual_kernel_log": "lean_logs/proof30_v25/lean436_Cobalt_OddPrimePlusOneImpossibility.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_OddPrimePlusOneImpossibility.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_ParametricRLayerBound_Nmin11Ge1155.lean",
+      "sha256": "a8019b2095f8c247",
+      "mutants": [
+        "mutant_M54_r2_fails_at_m5_n6_N60"
+      ],
+      "statement_pin_count": 33,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 8086,
+      "dual_kernel_log": "lean_logs/wave36/lean436_Cobalt_ParametricRLayerBound_Nmin11Ge1155.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_ParametricRLayerBound_Nmin11Ge1155.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_PeelOpen32LyapunovCoherence.lean",
+      "sha256": "f68d2a5c15bbd2fb",
+      "mutants": [
+        "mutant_M52_non_strict_lyapunov_allows_two_cycle"
+      ],
+      "statement_pin_count": 14,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 6012,
+      "dual_kernel_log": "lean_logs/wave35/lean436_Cobalt_PeelOpen32LyapunovCoherence.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_PeelOpen32LyapunovCoherence.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_SharperThanSitjar_Nmin11Ge1151.lean",
+      "sha256": "7f7bd6121d3f8176",
+      "mutants": [
+        "mutant_M53_n5_N28_hits_m_sub_1_outside_Dp"
+      ],
+      "statement_pin_count": 24,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 7927,
+      "dual_kernel_log": "lean_logs/wave35/lean436_Cobalt_SharperThanSitjar_Nmin11Ge1151.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_SharperThanSitjar_Nmin11Ge1151.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_Z127CircularMaxGapOrbitReduction.lean",
+      "sha256": "53968c8238638d49",
+      "mutants": [
+        "mutant_M55_z127_k7_bound_108_sharp"
+      ],
+      "statement_pin_count": 8,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 5392,
+      "dual_kernel_log": "lean_logs/wave36/lean436_Cobalt_Z127CircularMaxGapOrbitReduction.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_Z127CircularMaxGapOrbitReduction.formalization.yaml"
+    },
+    {
+      "file": "Cobalt_Zeta5GoldenRatioAndZeta12Cap.lean",
+      "sha256": "021b60b46b5798e8",
+      "mutants": [
+        "mutant_M37_dropping_n1030_allows_empty_mod5_bucket"
+      ],
+      "statement_pin_count": 43,
+      "dual_kernel_verified": true,
+      "nanoda_checked_decls": 15547,
+      "dual_kernel_log": "lean_logs/proofs36_37_v28/lean436_Cobalt_Zeta5GoldenRatioAndZeta12Cap.log",
+      "taint_bits": 0,
+      "yaml": "Cobalt_Zeta5GoldenRatioAndZeta12Cap.formalization.yaml"
+    }
+  ]
+}

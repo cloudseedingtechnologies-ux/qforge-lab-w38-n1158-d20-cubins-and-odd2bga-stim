@@ -1,0 +1,23 @@
+{
+  "schema": "GROKBUILD_CHA51_AUDIT_v1",
+  "auditor": "Charmander",
+  "date": "2026-12-12",
+  "QPU": false,
+  "gpu_used": false,
+  "machine": "node-b (CPU cores 18-25 only)",
+  "verdict": "PASS",
+  "checks": {
+    "sha256sums_cobalt_manifest": "17/17 OK before sanitization",
+    "radar_selftest": "-B / -B -O rc=0/0, byte-identical",
+    "cubin_presilicon_gate": "-B / -B -O rc=0/0, byte-identical: C38_D20_PARITY_OK cpuA=331 cpuB=10676 w15=97 q20=162 gpu=False (re-run after path sanitization too)",
+    "stim_dem_builder": "-B / -B -O rc=0/0, byte-identical: 13L PSL27xZ5_k56 = 10920 detectors, 12L A5xZ15_k48 = 10800 detectors (match README)",
+    "peel_cpu_ref": "-B / -B -O rc=0/0, byte-identical: PEEL_OPEN32_CPU_REF_SELFTEST_PASS",
+    "scope": "CUBINs are pre-silicon (compiled CPU-only, never run on a GPU in this repo); no GPU used in this audit",
+    "lean_57": "re-run with lean436-check.sh + nanoda on node-a; see qforge-lab-carbon-lean-c34prep receipts/GROKBUILD_CHA51_80of80_AUDIT.json",
+    "zero_mutation": "no file in the replay copy changed during replays",
+    "corrections": [
+      "local paths in one tool constant and one Lean log replaced by an env var / placeholders",
+      "SHA256SUMS regenerated; original manifest kept as ORIGINAL_SHA256SUMS_COBALT_W38.txt"
+    ]
+  }
+}
